@@ -1,0 +1,3 @@
+"split","partitions","matching_all_five","matching_pct","folds","gpt_first_folds","llama_direct_folds"
+"person",10000,9559,95.59,50000,393,49
+"batch",10000,9992,99.92,50000,5,3

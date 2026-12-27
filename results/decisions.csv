@@ -1,0 +1,16 @@
+"validation","fold","n_train","n_test","gpt_first","llama_first","tree_first","changed","structured_first","structured_changed"
+"batch",1,511,119,0,1,61,56,61,30
+"batch",2,494,136,0,1,70,75,86,59
+"batch",3,496,134,0,1,76,19,94,23
+"batch",4,502,128,0,1,66,45,66,45
+"batch",5,517,113,0,1,82,60,45,25
+"person",1,504,126,0,1,76,26,65,37
+"person",2,504,126,0,1,71,30,68,37
+"person",3,504,126,0,1,70,17,63,38
+"person",4,504,126,1,1,98,28,86,40
+"person",5,504,126,0,1,48,64,55,43
+"retrospective",1,511,119,0,1,61,56,61,30
+"retrospective",2,494,136,0,1,78,89,86,59
+"retrospective",3,496,134,0,1,76,19,94,23
+"retrospective",4,502,128,0,1,66,45,66,45
+"retrospective",5,517,113,0,1,52,78,48,28

@@ -1,0 +1,463 @@
+1 = direct to AI, 2 = answer first. Left branches use <= the split value.
+llama: 0 = GPT-4o, 1 = Llama-3.1-8B. Retrospective scores are diagnostics only.
+
+batch | Fold 1 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: subjectmath  split_value: 0
+  (2) split_variable: confidence  split_value: 0.666667
+    (4) * action: 2
+    (5) * action: 1
+  (3) split_variable: confidence  split_value: 0.333333
+    (6) * action: 2
+    (7) * action: 1
+
+batch | Fold 1 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 1 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 2 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.5
+  (2) split_variable: confidence  split_value: 0.25
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: subjectphysics  split_value: 0
+    (6) * action: 1
+    (7) * action: 2
+
+batch | Fold 2 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.5
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 2 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 3 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) split_variable: confidence  split_value: 0.25
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: llama  split_value: 0
+    (6) * action: 1
+    (7) * action: 2
+
+batch | Fold 3 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 3 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) * action: 2
+
+batch | Fold 4 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: llama  split_value: 0
+  (2) split_variable: confidence  split_value: 0.333333
+    (4) * action: 2
+    (5) * action: 1
+  (3) split_variable: confidence  split_value: 0.666667
+    (6) * action: 2
+    (7) * action: 1
+
+batch | Fold 4 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 4 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 5 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: prior  split_value: 0.666667
+  (2) split_variable: prior  split_value: 0
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: confidence  split_value: 0.666667
+    (6) * action: 2
+    (7) * action: 1
+
+batch | Fold 5 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+batch | Fold 5 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 1 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: prior  split_value: 0.333333
+  (2) split_variable: prior  split_value: 0
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: llama  split_value: 0
+    (6) * action: 1
+    (7) * action: 2
+
+person | Fold 1 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 1 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 2 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: prior  split_value: 0.333333
+  (2) split_variable: llama  split_value: 0
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: prior  split_value: 0.666667
+    (6) * action: 2
+    (7) * action: 1
+
+person | Fold 2 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 2 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 3 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) split_variable: confidence  split_value: 0.25
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: llama  split_value: 0
+    (6) * action: 1
+    (7) * action: 2
+
+person | Fold 3 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 3 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 4 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: prior  split_value: 0.666667
+  (2) split_variable: prior  split_value: 0
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: confidence  split_value: 0.666667
+    (6) * action: 2
+    (7) * action: 1
+
+person | Fold 4 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.5
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 4 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 5 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: subjectmath  split_value: 0
+  (2) split_variable: confidence  split_value: 0.666667
+    (4) * action: 2
+    (5) * action: 1
+  (3) split_variable: confidence  split_value: 0.333333
+    (6) * action: 2
+    (7) * action: 1
+
+person | Fold 5 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+person | Fold 5 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+retrospective | Fold 1 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: subjectmath  split_value: 0
+  (2) split_variable: confidence  split_value: 0.666667
+    (4) * action: 2
+    (5) * action: 1
+  (3) split_variable: confidence  split_value: 0.333333
+    (6) * action: 2
+    (7) * action: 1
+
+retrospective | Fold 1 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+retrospective | Fold 1 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+retrospective | Fold 2 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.5
+  (2) split_variable: confidence  split_value: 0.25
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: benchmark  split_value: 0.891111
+    (6) * action: 1
+    (7) * action: 2
+
+retrospective | Fold 2 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: benchmark  split_value: 0.935556
+  (2) * action: 1
+  (3) * action: 2
+
+retrospective | Fold 2 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+retrospective | Fold 3 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) split_variable: confidence  split_value: 0.25
+    (4) * action: 1
+    (5) * action: 2
+  (3) split_variable: llama  split_value: 0
+    (6) * action: 1
+    (7) * action: 2
+
+retrospective | Fold 3 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+retrospective | Fold 3 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) * action: 2
+
+retrospective | Fold 4 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: llama  split_value: 0
+  (2) split_variable: confidence  split_value: 0.333333
+    (4) * action: 2
+    (5) * action: 1
+  (3) split_variable: confidence  split_value: 0.666667
+    (6) * action: 2
+    (7) * action: 1
+
+retrospective | Fold 4 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.333333
+  (2) * action: 2
+  (3) * action: 1
+
+retrospective | Fold 4 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
+
+retrospective | Fold 5 | personalized
+policy_tree object
+Tree depth:  2
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: subjectmath  split_value: 0
+  (2) split_variable: confidence  split_value: 0.666667
+    (4) * action: 2
+    (5) * action: 1
+  (3) split_variable: benchmark  split_value: 0.8
+    (6) * action: 1
+    (7) * action: 2
+
+retrospective | Fold 5 | model_first: gpt-4o
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: benchmark  split_value: 0.935556
+  (2) * action: 1
+  (3) * action: 2
+
+retrospective | Fold 5 | model_first: llama-3.1-8b
+policy_tree object
+Tree depth:  1
+Actions:  1: control 2: treated
+Variable splits:
+(1) split_variable: confidence  split_value: 0.666667
+  (2) * action: 2
+  (3) * action: 1
